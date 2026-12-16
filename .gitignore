@@ -1,0 +1,9 @@
+# Python 缓存与编译产物
+__pycache__/
+*.py[cod]
+
+# 论文 PDF 不纳入仓库
+*.pdf
+
+# 编辑器工具（modernize）的运行时文件
+.github/modernize/
